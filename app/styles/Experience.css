@@ -1,0 +1,129 @@
+.experience-timeline {
+  position: relative;
+  margin-top: 3rem;
+  padding-left: 2rem;
+  border-left: 2px solid #8ec0fc;
+}
+
+.experience-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+
+.experience-dot {
+  position: absolute;
+  top: 2rem;
+  left: calc(-2rem - 8px);
+  width: 14px;
+  height: 14px;
+  box-shadow: 0 0 0 5px #8ec0fc;
+  background: var(--accent, #102e60);
+  border-radius: 50%;
+}
+
+.experience-card {
+  padding: 2rem;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 16px;
+}
+
+.experience-card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  transform: translateY(-4px);
+}
+
+.experience-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.experience-role {
+  margin: 0 0 0.4rem;
+  color: #172033;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.experience-company {
+  margin: 0 0 0.3rem;
+  color: var(--accent, #102e60);
+  font-weight: 600;
+}
+
+.experience-location {
+  margin: 0;
+  color: #3573de;
+  font-size: 0.9rem;
+}
+
+.experience-period {
+  padding: 0.5rem 1rem;
+  background: #acd0fc;
+  color: #102e60;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 50px;
+}
+
+.experience-responsibilities {
+  margin: 1.5rem 0;
+  padding-left: 1.2rem;
+}
+
+.experience-responsibilities li {
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+  color: #475569;
+}
+
+.experience-responsibilities li::marker {
+  color: var(--accent, #102e60);
+}
+
+.experience-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.experience-tag {
+  padding: 0.4rem 0.9rem;
+   border: 1px solid #dbeafe;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .experience-timeline {
+    padding-left: 1.5rem;
+  }
+
+  .experience-dot {
+    left: calc(-1.5rem - 8px);
+  }
+
+  .experience-card {
+    padding: 1.25rem;
+  }
+
+  .experience-header {
+    flex-direction: column;
+  }
+
+  .experience-role {
+    font-size: 1.15rem;
+  }
+}

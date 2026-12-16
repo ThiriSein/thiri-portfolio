@@ -72,7 +72,12 @@ export function PortfolioHero() {
               label="Get In Touch"
               variant="outline"
             />
-            <ActionLink href="#contact" label="View CV" variant="secondary" />
+            <ActionLink
+              href="/Thiri_Sein_CV.pdf"
+              label="View CV"
+              variant="secondary"
+              openTab
+            />
           </div>
           <div className="hero-detail">
             DATA SCIENCE <span>✦</span> MACHINE LEARNING <span>✦</span> SOFTWARE
