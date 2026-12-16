@@ -106,7 +106,7 @@ export default function Projects() {
                     className="project-arrow"
                     aria-label={`View ${project.title} on GitHub`}
                   >
-                    <span aria-hidden="true">{"\u2197\uFE0E"}</span>
+                    {"\u2197\uFE0E"}
                   </a>
                 )}
               </div>
@@ -133,7 +133,7 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="project-link"
                   >
-                    View Repository ↗
+                    View Repository {"\u2197\uFE0E"}
                   </a>
                 )}
               </div>
