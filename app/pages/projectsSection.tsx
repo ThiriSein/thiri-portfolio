@@ -106,7 +106,7 @@ export default function Projects() {
                     className="project-arrow"
                     aria-label={`View ${project.title} on GitHub`}
                   >
-                    ↗
+                    <span aria-hidden="true">{"\u2197\uFE0E"}</span>
                   </a>
                 )}
               </div>
